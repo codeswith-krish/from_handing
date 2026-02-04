@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>school project</title>
+    <link rel="stylesheet" href="/style.css"> 
+   <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gradient-to-br from-blue-100 via-blue-200 to-purple-200 min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <ul class="flex flex-col md:flex-row justify-around items-center p-5 gap-4 font-semibold">
+            <li class="hover:text-blue-600 cursor-pointer">Home</li>
+            <li class="hover:text-blue-600 cursor-pointer">About</li>
+            <li class="hover:text-blue-600 cursor-pointer">Contact</li>
+            <li class="text-blue-600">Admission</li>
+            <li class="hover:text-blue-600 cursor-pointer">Fee Payment</li>
+        </ul>
+    </nav>
+
+    <!-- Main Form Card -->
+    <div class="flex justify-center items-center px-4 py-12">
+        <div class="bg-white/90 backdrop-blur-xl shadow-2xl rounded-2xl w-full max-w-4xl p-8 md:p-12">
+
+            <h1 class="text-4xl font-bold text-center text-blue-700 mb-2">
+                Admission Form
+            </h1>
+            <p class="text-center text-gray-500 mb-10">
+                Please fill in the details carefully
+            </p>
+
+            <form action="/admission" method="post" class="space-y-10">
+
+                <!-- Name -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <input type="text" name="first_name" placeholder="First Name"
+                        class="input-style pt-2 pb-2">
+                    <input type="text" name="last_name" placeholder="Last Name"
+                        class="input-style">
+                </div>
+
+                <!-- date of birth -->
+                <div>
+                    <label class="block mb-2 font-semibold">Date of Birth</label>
+                    <input type="date" name="date_of_birth"
+                        class="input-style w-full md:w-1/2">
+                </div>
+
+                <!-- Gender -->
+                <div>
+                    <label class="block mb-2 font-semibold">Gender</label>
+                    <div class="flex gap-6">
+                        <label class="flex items-center gap-2">
+                            <input type="radio" name="gender" value="male" class="accent-blue-600">
+                            Male
+                        </label>
+                        <label class="flex items-center gap-2">
+                            <input type="radio" name="gender" value="female" class="accent-blue-600">
+                            Female
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <input type="text" name="phone_number" placeholder="Phone Number"
+                        class="input-style pt-2 pb-2">
+                    <input type="email" name="Email" placeholder="Email Address"
+                        class="input-style pt-2 pb-2">
+                </div>
+
+                <!-- Residential Address -->
+                <div>
+                    <h2 class="section-title">Residential Address</h2>
+                    <div class="space-y-4">
+                        <input type="text" name="resident_address[street1]" placeholder="Street 1" class="input-style">
+                        <input type="text" name="resident_address[street2]" placeholder="Street 2" class="input-style">
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <input type="text" name="resident_address[city]" placeholder="City" class="input-style">
+                            <input type="text" name="resident_address[pincode]" placeholder="Pincode" class="input-style">
+                            <input type="text" name="resident_address[state]" placeholder="State" class="input-style">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Permanent Address -->
+                <div>
+                    <h2 class="section-title">Permanent Address</h2>
+                    <div class="space-y-4">
+                        <input type="text" name="permanent_address[street1]" placeholder="Street 1" class="input-style">
+                        <input type="text" name="permanent_address[street2]" placeholder="Street 2" class="input-style">
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <input type="text" name="permanent_address[city]" placeholder="City" class="input-style">
+                            <input type="text" name="permanent_address[pincode]" placeholder="Pincode" class="input-style">
+                            <input type="text" name="permanent_address[state]" placeholder="State" class="input-style">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submit -->
+                <div class="flex justify-center pt-6">
+                    <button type="submit"
+                        class="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-10 py-4 rounded-xl text-lg font-semibold shadow-lg hover:scale-105 transition">
+                        Submit Application
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>
